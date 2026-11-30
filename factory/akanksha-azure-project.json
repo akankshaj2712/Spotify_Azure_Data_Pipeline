@@ -1,0 +1,16 @@
+{
+	"name": "akanksha-azure-project",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "canadacentral",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "708d0930-36cf-4574-bb33-19a37ce99509",
+		"tenantId": "7bd08b0b-3395-4dc1-94bb-d0b2e56a497f"
+	}
+}
